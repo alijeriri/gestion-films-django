@@ -1,0 +1,49 @@
+.hero {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #fff;
+    border-radius: 1rem;
+    padding: 4rem 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+    font-weight: 800;
+    font-size: 2.75rem;
+}
+
+.film-card {
+    transition: transform .15s ease, box-shadow .15s ease;
+    height: 100%;
+}
+
+.film-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .12);
+}
+
+.film-card img.card-img-top {
+    height: 320px;
+    object-fit: cover;
+    background: #e9ecef;
+}
+
+.placeholder-poster {
+    height: 320px;
+    background: linear-gradient(135deg, #495057, #212529);
+    color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.note-badge {
+    background: #ffc107;
+    color: #212529;
+    font-weight: 700;
+}
+
+.stat-card {
+    border-left: 4px solid #0d6efd;
+}
